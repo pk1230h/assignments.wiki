@@ -1,4 +1,3 @@
-# List of Commands (assignment 6)
 ## Brew
 ```
 brew install --cask [CASK] # install the cask(application) and manage by homebrew
