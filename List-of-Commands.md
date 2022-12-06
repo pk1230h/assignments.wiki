@@ -29,7 +29,7 @@ history #show the terminal history of all typing
 ```
 psgrep -a | grep [KEYWORDS] #find all process related to keywoard
 ```
-# du
+## du
 ```
 du -sh # total size in the current directory in human-readable format
 du -h # show all files size under the current directory in human-readable format
